@@ -11,13 +11,16 @@
 | Controls | 인증기준 해설서, 통제항목별 Markdown·JSON | [csaprepo/controls](https://github.com/csaprepo/controls) |
 | Guides | 인증 신청 자료, 취약점 점검 가이드, 변경·신고 안내 | [csaprepo/guides](https://github.com/csaprepo/guides) |
 | Tools | 수수료 계산기 등 선택형 지원 도구 | [csaprepo/tools](https://github.com/csaprepo/tools) |
-| Services | CSAP 인증서 발급현황 JSON·CSV와 수집기 | [csaprepo/services](https://github.com/csaprepo/services) |
+| Services | CSAP 인증서 발급현황 JSON·CSV 데이터 | [csaprepo/services](https://github.com/csaprepo/services) |
 | Schemas | 저장소 공통 JSON Schema와 데이터 구조 | [csaprepo/schemas](https://github.com/csaprepo/schemas) |
 
 ## 무엇을 찾고 있나요?
 
 - 인증기준을 통제번호로 찾기 → [Controls](https://github.com/csaprepo/controls)
 - 신청 양식이나 취약점 점검 자료 확인 → [Guides](https://github.com/csaprepo/guides)
+- 자산관리대장 작성 항목 확인 → [자산관리대장](https://github.com/csaprepo/guides/tree/main/application/converted/02.%20자산관리대장)
+- 인증유형별 보안운영명세서 확인 → [보안운영명세서](https://github.com/csaprepo/guides/tree/main/application/converted/03.%20보안운영명세서)
+- 사후 서면평가 증적 확인 → [사후 서면평가 증적 제출 목록](https://github.com/csaprepo/guides/tree/main/application/converted/04.%20사후%20서면평가%20증적%20제출%20목록)
 - 수수료 계산기 실행 → [Tools](https://github.com/csaprepo/tools)
 - 인증받은 서비스 목록 조회 → [Services](https://github.com/csaprepo/services)
 - JSON 필드와 검증 규칙 확인 → [Schemas](https://github.com/csaprepo/schemas)
