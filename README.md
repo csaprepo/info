@@ -8,7 +8,7 @@
 
 | 저장소 | 내용 | 바로가기 |
 | --- | --- | --- |
-| Controls | 인증기준 해설서, 통제항목별 Markdown·JSON | [csaprepo/controls](https://github.com/csaprepo/controls) |
+| Controls | 인증기준 해설서, 통제항목별 Markdown | [csaprepo/controls](https://github.com/csaprepo/controls) |
 | Guides | 인증 신청 자료, 취약점 점검 가이드, 변경·신고 안내 | [csaprepo/guides](https://github.com/csaprepo/guides) |
 | Tools | 수수료 계산기 등 선택형 지원 도구 | [csaprepo/tools](https://github.com/csaprepo/tools) |
 | Services | CSAP 인증서 발급현황 JSON·CSV 데이터 | [csaprepo/services](https://github.com/csaprepo/services) |
@@ -27,11 +27,21 @@
 
 ## Info 저장소 구성
 
-- [`faq/`](faq/): CSAP FAQ 구조화 데이터
+- [`faq/`](faq/): CSAP FAQ Markdown 문서
 - [`notices/`](notices/): 주요 공개 공지의 Markdown 변환본
-- [`sources/metadata.json`](sources/metadata.json): 공식 자료의 파일명, 게시 페이지, 크기, SHA-256 등 출처 메타데이터
+- [`docs/system-guide/`](docs/system-guide/): 보안인증제도 안내서 Markdown
+- [`SOURCES.md`](SOURCES.md): 공식 게시물 직접 URL, 적용 경로, 첨부파일 SHA-256
 
-PDF, HWP, ZIP 원문은 저장소에 포함하지 않고 메타데이터만 제공합니다. 안내서 Markdown은 [`docs/system-guide/`](docs/system-guide/)에 풀어서 관리합니다. 필요한 원문은 공식 게시 페이지에서 내려받아 메타데이터의 SHA-256과 비교할 수 있습니다.
+PDF, HWP, ZIP 원문은 저장소에 포함하지 않습니다. 필요한 원문은 `SOURCES.md`의 공식 게시물에서 내려받고 기록된 SHA-256과 비교할 수 있습니다.
+
+## 저장소별 출처
+
+- [Info](SOURCES.md)
+- [Controls](https://github.com/csaprepo/controls/blob/main/SOURCES.md)
+- [Guides](https://github.com/csaprepo/guides/blob/main/SOURCES.md)
+- [Tools](https://github.com/csaprepo/tools/blob/main/SOURCES.md)
+- [Services](https://github.com/csaprepo/services/blob/main/SOURCES.md)
+- [Schemas](https://github.com/csaprepo/schemas/blob/main/SOURCES.md)
 
 ## 공식 페이지
 
