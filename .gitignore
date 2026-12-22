@@ -7,3 +7,6 @@
 # Official PDF/HWP/ZIP sources are metadata-only
 *.zip
 *.ZIP
+
+# Keep this repository-specific ignore file local
+/.gitignore
